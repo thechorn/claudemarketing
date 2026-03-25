@@ -1,7 +1,7 @@
 {
-  "generated": "2026-03-19T13:41:40",
-  "total_skills": 56,
-  "total_categories": 10,
+  "generated": "2026-03-25",
+  "total_skills": 58,
+  "total_categories": 11,
   "categories": [
     {
       "key": "paid-media",
@@ -673,6 +673,11 @@
           "has_reference": true,
           "has_examples": true,
           "install_command": "git clone https://github.com/thatrebeccarae/claude-marketing.git && cp -r claude-marketing/skills/research-digest ~/.claude/skills/"
+        },
+        {
+          "slug": "deep-research",
+          "name": "deep-research",
+          "description": "Run deep, multi-source web research on any marketing topic in an isolated Explore subagent \u2014 competitive intelligence, market sizing, audience profiling, trend analysis, brand benchmarking, and industry data. Forks context so heavy research doesn't pollute your main conversation. Returns a structured research brief with findings, data points, and cited sources. Use mid-workflow when you need real intelligence before writing copy, building strategy, or presenting to a client."
         }
       ]
     },
@@ -1211,6 +1216,18 @@
           "has_reference": true,
           "has_examples": true,
           "install_command": "git clone https://github.com/thatrebeccarae/claude-marketing.git && cp -r claude-marketing/skills/sync-repos ~/.claude/skills/"
+        }
+      ]
+    },
+    {
+      "key": "integrations",
+      "label": "Integrations",
+      "order": 11,
+      "skills": [
+        {
+          "slug": "mcp-campaign-coordinator",
+          "name": "mcp-campaign-coordinator",
+          "description": "Orchestrate full campaign launches across your connected MCP tools in one workflow: Klaviyo for email/SMS setup, Notion for project tracking, Slack for team notifications, Google Calendar for scheduling, and Gmail for stakeholder briefings. Use when launching a new campaign, planning a product release, coordinating a seasonal push, or kicking off a multi-channel marketing program. Requires at least one MCP tool connected."
         }
       ]
     }
@@ -2356,6 +2373,56 @@
       "has_reference": true,
       "has_examples": true,
       "install_command": "git clone https://github.com/thatrebeccarae/claude-marketing.git && cp -r claude-marketing/skills/sync-repos ~/.claude/skills/"
+    },
+    {
+      "slug": "deep-research",
+      "name": "deep-research",
+      "description": "Run deep, multi-source web research on any marketing topic in an isolated Explore subagent \u2014 competitive intelligence, market sizing, audience profiling, trend analysis, brand benchmarking, and industry data. Forks context so heavy research doesn't pollute your main conversation. Returns a structured research brief with findings, data points, and cited sources. Use mid-workflow when you need real intelligence before writing copy, building strategy, or presenting to a client.",
+      "summary": "Context-isolated marketing research agent using context: fork + agent: Explore. Gathers multi-source intelligence on competitors, markets, audiences, and trends. Returns a structured brief without filling your main conversation context.",
+      "category": "strategy",
+      "category_label": "Strategy & Research",
+      "category_order": 5,
+      "domain": "research",
+      "version": "1.0.0",
+      "updated": "2026-03-25",
+      "tested": "2026-03-25",
+      "tested_with": "Claude Code v2.1",
+      "capabilities": [
+        "Context-Forked Research (context: fork + agent: Explore)",
+        "Competitive Intelligence",
+        "Market Sizing & Trend Research",
+        "Audience Intelligence via Community Mining",
+        "Brand & Positioning Benchmarking"
+      ],
+      "has_scripts": false,
+      "has_reference": true,
+      "has_examples": true,
+      "install_command": "git clone https://github.com/thatrebeccarae/claude-marketing.git && cp -r claude-marketing/skills/deep-research ~/.claude/skills/"
+    },
+    {
+      "slug": "mcp-campaign-coordinator",
+      "name": "mcp-campaign-coordinator",
+      "description": "Orchestrate full campaign launches across your connected MCP tools in one workflow: Klaviyo for email/SMS setup, Notion for project tracking, Slack for team notifications, Google Calendar for scheduling, and Gmail for stakeholder briefings. Use when launching a new campaign, planning a product release, coordinating a seasonal push, or kicking off a multi-channel marketing program. Requires at least one MCP tool connected.",
+      "summary": "Skills + MCP orchestration skill for campaign launches. Coordinates across Klaviyo, Notion, Slack, Google Calendar, and Gmail in a single invocation. Demonstrates the Skills + MCP pattern \u2014 workflow logic from the skill, live data from your connected tools.",
+      "category": "integrations",
+      "category_label": "Integrations",
+      "category_order": 11,
+      "domain": "campaign-management",
+      "version": "1.0.0",
+      "updated": "2026-03-25",
+      "tested": "2026-03-25",
+      "tested_with": "Claude Code v2.1",
+      "capabilities": [
+        "MCP Orchestration (Klaviyo + Notion + Slack + GCal + Gmail)",
+        "Campaign Launch Scaffolding",
+        "Multi-Tool Milestone Coordination",
+        "Campaign Setup Audit",
+        "Plan-Only Mode for Pre-Approval Workflows"
+      ],
+      "has_scripts": false,
+      "has_reference": true,
+      "has_examples": true,
+      "install_command": "git clone https://github.com/thatrebeccarae/claude-marketing.git && cp -r claude-marketing/skills/mcp-campaign-coordinator ~/.claude/skills/"
     }
   ]
 }
