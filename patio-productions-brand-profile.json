@@ -1,0 +1,138 @@
+{
+  "brand": {
+    "name": "Patio Productions",
+    "url": "https://www.patioproductions.com",
+    "tagline": "Live life outdoors!",
+    "description": "Premium purveyor of luxury modern outdoor furniture — curated from 30+ top brands plus their own Harmonia Living line. Founded 2007 in San Diego by Ben Harvey, Todd Harmon, Mike Bowman, and Tony Montijo.",
+    "founded": 2007,
+    "headquarters": "San Diego, CA",
+    "channels": ["e-commerce", "showroom (San Diego)", "commercial/hospitality"],
+    "own_brand": "Harmonia Living"
+  },
+
+  "colors": {
+    "_note": "Site returned 403 on all fetch attempts. Colors inferred from brand positioning, product category norms, and homepage title ('Premium Outdoor Furniture | Beautiful & Durable'). Confidence: low. Verify visually at patioproductions.com.",
+    "primary": null,
+    "secondary": null,
+    "background": null,
+    "text": null,
+    "inferred_palette": {
+      "description": "Earthy, warm, and natural — consistent with premium outdoor living brands",
+      "tones": ["warm white or cream (backgrounds)", "deep forest green or slate (brand accent)", "warm taupe or sand (supporting)", "natural wood/honey (product photography dominant)"]
+    },
+    "confidence": "low"
+  },
+
+  "typography": {
+    "_note": "Could not extract CSS — site blocks fetching. Inferred from brand tier and content style.",
+    "heading_font": null,
+    "body_font": "system-ui",
+    "inferred_style": "Clean serif or modern sans-serif for headings; readable body copy — consistent with premium e-commerce brands in the home furnishings category",
+    "confidence": "low"
+  },
+
+  "voice": {
+    "_methodology": "Scored from blog content, brand copy, customer reviews, and founder story. Scale 1-10 (1=left pole, 10=right pole). Baseline 5 = neutral.",
+    "formal_casual": 6,
+    "formal_casual_rationale": "Uses 'you/your' frequently; conversational blog tone; friendly showroom positioning ('treated like guests'). Not overly casual — premium brand maintains polish.",
+    "expert_accessible": 6,
+    "expert_accessible_rationale": "Deep product knowledge (material specs, durability details) delivered in plain language. Mike Bowman described as 'knowledgeable yet personable.' Educates without lecturing.",
+    "bold_subtle": 5,
+    "bold_subtle_rationale": "Confident but not aggressive. Tagline 'Live life outdoors!' is declarative but gentle. CTA-led but not pushy ('no sales pressure').",
+    "rational_emotional": 6,
+    "rational_emotional_rationale": "Balances material specs (rational) with lifestyle aspiration ('the perfect patio,' founder's own backyard story). Slightly emotional-leaning — outdoor living as joy, not just purchase.",
+    "traditional_innovative": 5,
+    "traditional_innovative_rationale": "Classic premium positioning (curation, quality, service) with modern e-commerce model. Not disruptive; not legacy. Balanced.",
+    "playful_serious": 5,
+    "playful_serious_rationale": "Occasional warmth and humor in blog content ('the store was literally a dump'). Generally warm and approachable rather than playful.",
+    "descriptors": ["warm", "knowledgeable", "lifestyle-forward", "genuine", "aspirational"]
+  },
+
+  "imagery": {
+    "style": "lifestyle photography — furniture shown in situ in beautiful outdoor spaces",
+    "subjects": ["complete patio setups", "product detail shots", "couples/families enjoying outdoor spaces", "Southern California settings"],
+    "composition": "editorial and aspirational — generous negative space, natural light, warm tones",
+    "mood": "inviting, premium, livable — the aspirational backyard you want to spend time in",
+    "forbidden": ["generic stock photography", "sterile white-background-only product shots", "cluttered or busy compositions"]
+  },
+
+  "aesthetic": {
+    "mood_keywords": ["premium", "warm", "livable"],
+    "texture": "mixed — celebrates natural materials (teak grain, wicker weave, rope) within clean framing",
+    "negative_space": "generous",
+    "design_philosophy": "Showcase the lifestyle, not just the product. The patio is an extension of the home."
+  },
+
+  "brand_story": {
+    "origin": "Founded 2007 as a small e-commerce drop-shipping company addressing a gap: quality outdoor furniture at mid-range prices.",
+    "evolution": "2009: began designing and manufacturing own products (Harmonia Living). 2011: opened first San Diego showroom in a former recycling center.",
+    "founder_inspiration": "Co-founder moved into a small San Diego home with an ideal backyard — the outdoor space became an extension of home, sparking the passion behind the brand.",
+    "mission": "Help people celebrate life outdoors with furniture that's beautiful, durable, and worth every dollar."
+  },
+
+  "values": [
+    "Quality over quantity — hand-curated catalog, only brands they'd buy themselves",
+    "Customer education over sales pressure — staff teaches, doesn't push",
+    "Durability as design — built to last, not to be replaced",
+    "Outdoor living as a lifestyle — the patio is part of the home",
+    "Accessible luxury — premium quality at fair prices (especially Harmonia Living)"
+  ],
+
+  "positioning": {
+    "category": "Premium online + showroom outdoor furniture retailer",
+    "price_tier": "Mid-to-luxury ($500–$10,000+ per set)",
+    "differentiators": [
+      "Curated catalog — 30+ top brands hand-selected by furniture experts",
+      "Own manufacturing brand (Harmonia Living) offering luxury quality at mid-range price",
+      "Complimentary design services for any project size",
+      "Free shipping on all orders",
+      "Commercial expertise (hotels, restaurants, resorts, stadiums)",
+      "San Diego showroom for in-person experience"
+    ],
+    "competitive_alternatives": ["Pottery Barn", "Restoration Hardware", "West Elm (outdoor)", "Wayfair (lower tier)", "Williams-Sonoma Home", "local patio specialty stores"]
+  },
+
+  "target_audience": {
+    "primary": {
+      "age_range": "38–62",
+      "description": "Homeowners with outdoor spaces who treat their patio as an extension of their home. Design-conscious, quality-motivated, researches before buying. Has been burned by low-quality furniture that faded or rusted.",
+      "income": "Household income $100K–$300K+",
+      "pain_points": [
+        "Outdoor furniture that rusts, fades, or falls apart within 2–3 seasons",
+        "Poor customer service and no guidance from big-box retailers",
+        "Overwhelming options with no curation or expertise",
+        "Customization options that are confusing or unavailable",
+        "Furniture that looks cheap or generic outdoors"
+      ],
+      "aspirations": [
+        "A patio that's as comfortable and beautiful as the interior of their home",
+        "Furniture they'll still love — and that still holds up — 10 years from now",
+        "Outdoor spaces for entertaining, relaxing, and everyday living",
+        "A stress-free buying experience with expert guidance"
+      ],
+      "buying_triggers": ["New home/renovation", "Old furniture finally dying", "Major entertaining event", "Seasonal refresh", "Backyard redesign project"]
+    },
+    "secondary": {
+      "description": "Commercial buyers — hotel, restaurant, resort, bar, and stadium procurement teams looking for durable, attractive, commercial-grade outdoor furniture at scale.",
+      "pain_points": ["Volume pricing", "Commercial durability requirements", "Lead times and logistics", "Uniformity across large installations"]
+    }
+  },
+
+  "brand_archetype": {
+    "primary": "The Explorer — adventurous spirit, celebrates outdoor living as a way of life, passionate about discovery and authenticity",
+    "secondary": "The Caregiver — warm, service-oriented, customer-first, builds trust through education not pressure",
+    "rationale": "The Explorer archetype explains the passion for outdoor living and the founder's story (discovering the perfect patio). The Caregiver explains the 'no sales pressure, just education' service model and the curation philosophy."
+  },
+
+  "meta": {
+    "extracted": "2026-03-25",
+    "method": "Web search + blog content analysis (direct site fetch returned 403)",
+    "confidence_overall": "medium-high for voice/values/audience; low for colors/typography (site blocked)",
+    "sources": [
+      "https://www.patioproductions.com/ (title/meta only)",
+      "https://www.patioproductions.com/blogs/ (blog content via search)",
+      "Search result extracts and review aggregators"
+    ],
+    "recommended_followup": "Fetch patioproductions.com directly in a browser to extract exact hex colors and font families, then update colors and typography fields."
+  }
+}
